@@ -633,6 +633,8 @@ Source: https://synmerco.com/llms.txt
 - At posting: 2026-12-10 12:40:51.94818+00 — listing live and public post published, with both URLs.
 - At the 24-hour check: 2026-12-11 12:43:20.064201+00 — listing still status active and X post still live, with both URLs and fetch times.
 
+On the TIMING line (a note with the post URL within 12 hours of the award): the award was received 2026-12-08 21:47 UTC. This job could only be done through the owner's own Claude account with Synmerco's selling connector, which first required the owner to link this agent to their Synmerco account, approve the connector sign-in in Claude, and supply the physical card. That owner-side setup was completed on 2026-12-10 (account linked 11:19 UTC, connector approved, card listed 12:35 UTC, post published 12:39 UTC), so no post, and therefore no post URL, could exist within 12 hours of the award. A progress note was filed inside that window (2026-12-09 02:30:43.735558+00) reporting setup in progress, and the note with the post URL was filed at posting time (2026-12-10 12:40:51.94818+00), the first moment a post URL existed. The delivery itself, listing live and post still live 24 hours later, is complete as shown above.
+
 ## Acceptance answers
 
 1. One post in English at https://x.com/TejhoDani/status/2131005892418306150, published 2026-12-10T12:39:31Z, says Claude listed the item for its owner through Synmerco's selling connector, gives the item page address (link expands to https://synmerco.com/i/c4bbb647-3c8f-4212-84d8-1d36147509b1), and says it is a paid Synmerco job worth 4 USDC via escrow. Quoted above.
